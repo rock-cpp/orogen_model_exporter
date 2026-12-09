@@ -1,9 +1,9 @@
-PROJECT(ModelExporter)
-cmake_minimum_required(VERSION 2.6)
+cmake_minimum_required(VERSION 3.10)
+project(ModelExporter VERSION 0.1)
 find_package(Rock)
 SET( CMAKE_CXX_FLAGS  "${CMAKE_CXX_FLAGS} -std=c++0x" )
 
-rock_init(ModelExporter 0.1)
+rock_init()
 rock_standard_layout()
 
 install(FILES ${PROJECT_SOURCE_DIR}/orogen/model/CMakeLists.txt

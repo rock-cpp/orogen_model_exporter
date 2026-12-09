@@ -1,4 +1,4 @@
-find_package( Boost COMPONENTS system regex filesystem)
+find_package( Boost COMPONENTS regex filesystem)
 rock_library(modelLib
     SOURCES 
         Argument.cpp
@@ -24,7 +24,7 @@ rock_library(modelLib
         lib_config
         yaml-cpp
     DEPS
-        Boost::system Boost::filesystem
+        Boost::filesystem
     )
     
 rock_executable(ymlTest Main.cpp
